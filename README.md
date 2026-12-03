@@ -63,6 +63,9 @@ The purpose of this project is to analyze marketing campaign performance, evalua
 - **Monitor Campaign Trends:** Use monthly performance analysis to identify changes in clicks, impressions, and spending, helping marketing teams respond to performance fluctuations.
 - **Improve Data Collection:** Include actual conversion counts and revenue data in future marketing reports to enable more comprehensive financial analysis, including CPA and ROAS.
 
+## Dashboard Preview
+![Image Alt](Images/Marketing_Performance_Dashboard.png)
+
 ## Project Files
 - Data/
 - Excel/
